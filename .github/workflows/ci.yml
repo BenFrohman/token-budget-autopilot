@@ -1,0 +1,44 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check out token-gatekeeper (native binary is built from source; WASM + Node wrapper are committed)
+        uses: actions/checkout@v4
+        with:
+          repository: BenFrohman/token-gatekeeper
+          path: token-gatekeeper
+
+      - uses: dtolnay/rust-toolchain@1.85.1
+
+      - name: Build token-gatekeeper native CLI
+        working-directory: token-gatekeeper
+        run: cargo build --release
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Run autopilot tests (native + WASM engines)
+        run: python3 -m unittest discover -s tests -v
+
+      - name: Smoke test the CLI
+        run: |
+          scripts/tg-budget --which
+          scripts/tg-budget --engine wasm --which
+          scripts/tg-budget --ceiling 0 tests/fixtures/control_lib.rs | cmp - tests/fixtures/control_lib.rs
+          scripts/tg-budget --stats tests/fixtures/build.log > /dev/null
+          scripts/tg-budget --ledger

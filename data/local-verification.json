@@ -1,0 +1,286 @@
+{
+ "native": {
+  "sink_tokens_in": 599226,
+  "sink_tokens_out": 7722,
+  "reduction_pct": 98.71,
+  "rows": [
+   {
+    "fixture": "unicode_byte_fallback.txt",
+    "action": "stage3",
+    "tokens_in": 31316,
+    "tokens_out": 181,
+    "bytes_in": 37789,
+    "bytes_out": 593,
+    "counter": "tiktoken/o200k_base"
+   },
+   {
+    "fixture": "archive_payload.txt.gz",
+    "action": "stage1",
+    "tokens_in": 28504,
+    "tokens_out": 91,
+    "bytes_in": 37075,
+    "bytes_out": 255,
+    "counter": "tiktoken/o200k_base"
+   },
+   {
+    "fixture": "module.wasm",
+    "action": "stage1",
+    "tokens_in": 5007,
+    "tokens_out": 92,
+    "bytes_in": 6517,
+    "bytes_out": 242,
+    "counter": "tiktoken/o200k_base"
+   },
+   {
+    "fixture": "binary_in_text_report.html",
+    "action": "stage2",
+    "tokens_in": 17837,
+    "tokens_out": 169,
+    "bytes_in": 27779,
+    "bytes_out": 456,
+    "counter": "tiktoken/o200k_base"
+   },
+   {
+    "fixture": "experiment7.ipynb",
+    "action": "stage4",
+    "tokens_in": 17107,
+    "tokens_out": 139,
+    "bytes_in": 25420,
+    "bytes_out": 468,
+    "counter": "tiktoken/o200k_base"
+   },
+   {
+    "fixture": "vendor.bundle.min.js",
+    "action": "ignore",
+    "tokens_in": 16381,
+    "tokens_out": 86,
+    "bytes_in": 48840,
+    "bytes_out": 233,
+    "counter": "tiktoken/o200k_base"
+   },
+   {
+    "fixture": "vendor.bundle.min.js.map",
+    "action": "ignore",
+    "tokens_in": 33719,
+    "tokens_out": 87,
+    "bytes_in": 50926,
+    "bytes_out": 234,
+    "counter": "tiktoken/o200k_base"
+   },
+   {
+    "fixture": "illustration.svg",
+    "action": "stage3",
+    "tokens_in": 47231,
+    "tokens_out": 158,
+    "bytes_in": 85058,
+    "bytes_out": 484,
+    "counter": "tiktoken/o200k_base"
+   },
+   {
+    "fixture": "page_dump.html",
+    "action": "stage4",
+    "tokens_in": 32623,
+    "tokens_out": 3981,
+    "bytes_in": 105639,
+    "bytes_out": 20541,
+    "counter": "tiktoken/o200k_base"
+   },
+   {
+    "fixture": "package-lock.json",
+    "action": "ignore",
+    "tokens_in": 112990,
+    "tokens_out": 87,
+    "bytes_in": 276375,
+    "bytes_out": 241,
+    "counter": "tiktoken/o200k_base"
+   },
+   {
+    "fixture": "telemetry.csv",
+    "action": "stage4",
+    "tokens_in": 180024,
+    "tokens_out": 301,
+    "bytes_in": 389192,
+    "bytes_out": 802,
+    "counter": "tiktoken/o200k_base"
+   },
+   {
+    "fixture": "openapi.json",
+    "action": "stage4",
+    "tokens_in": 62015,
+    "tokens_out": 1003,
+    "bytes_in": 325494,
+    "bytes_out": 2721,
+    "counter": "tiktoken/o200k_base"
+   },
+   {
+    "fixture": "build.log",
+    "action": "stage4",
+    "tokens_in": 14472,
+    "tokens_out": 1347,
+    "bytes_in": 29832,
+    "bytes_out": 4871,
+    "counter": "tiktoken/o200k_base"
+   },
+   {
+    "fixture": "control_README.md",
+    "action": "passthrough",
+    "tokens_in": 2019,
+    "tokens_out": 2019,
+    "bytes_in": 12360,
+    "bytes_out": 12360,
+    "counter": "tiktoken/o200k_base"
+   },
+   {
+    "fixture": "control_lib.rs",
+    "action": "passthrough",
+    "tokens_in": 3524,
+    "tokens_out": 3524,
+    "bytes_in": 11953,
+    "bytes_out": 11953,
+    "counter": "tiktoken/o200k_base"
+   }
+  ]
+ },
+ "wasm": {
+  "sink_tokens_in": 599226,
+  "sink_tokens_out": 7666,
+  "reduction_pct": 98.72,
+  "rows": [
+   {
+    "fixture": "unicode_byte_fallback.txt",
+    "action": "stage3",
+    "tokens_in": 31316,
+    "tokens_out": 174,
+    "bytes_in": 37789,
+    "bytes_out": 574,
+    "counter": "tiktoken/o200k_base"
+   },
+   {
+    "fixture": "archive_payload.txt.gz",
+    "action": "stage1",
+    "tokens_in": 28504,
+    "tokens_out": 91,
+    "bytes_in": 37075,
+    "bytes_out": 255,
+    "counter": "tiktoken/o200k_base"
+   },
+   {
+    "fixture": "module.wasm",
+    "action": "stage1",
+    "tokens_in": 5007,
+    "tokens_out": 92,
+    "bytes_in": 6517,
+    "bytes_out": 242,
+    "counter": "tiktoken/o200k_base"
+   },
+   {
+    "fixture": "binary_in_text_report.html",
+    "action": "stage2",
+    "tokens_in": 17837,
+    "tokens_out": 148,
+    "bytes_in": 27779,
+    "bytes_out": 399,
+    "counter": "tiktoken/o200k_base"
+   },
+   {
+    "fixture": "experiment7.ipynb",
+    "action": "stage4",
+    "tokens_in": 17107,
+    "tokens_out": 132,
+    "bytes_in": 25420,
+    "bytes_out": 449,
+    "counter": "tiktoken/o200k_base"
+   },
+   {
+    "fixture": "vendor.bundle.min.js",
+    "action": "ignore",
+    "tokens_in": 16381,
+    "tokens_out": 86,
+    "bytes_in": 48840,
+    "bytes_out": 233,
+    "counter": "tiktoken/o200k_base"
+   },
+   {
+    "fixture": "vendor.bundle.min.js.map",
+    "action": "ignore",
+    "tokens_in": 33719,
+    "tokens_out": 87,
+    "bytes_in": 50926,
+    "bytes_out": 234,
+    "counter": "tiktoken/o200k_base"
+   },
+   {
+    "fixture": "illustration.svg",
+    "action": "stage3",
+    "tokens_in": 47231,
+    "tokens_out": 151,
+    "bytes_in": 85058,
+    "bytes_out": 465,
+    "counter": "tiktoken/o200k_base"
+   },
+   {
+    "fixture": "page_dump.html",
+    "action": "stage4",
+    "tokens_in": 32623,
+    "tokens_out": 3981,
+    "bytes_in": 105639,
+    "bytes_out": 20541,
+    "counter": "tiktoken/o200k_base"
+   },
+   {
+    "fixture": "package-lock.json",
+    "action": "ignore",
+    "tokens_in": 112990,
+    "tokens_out": 87,
+    "bytes_in": 276375,
+    "bytes_out": 241,
+    "counter": "tiktoken/o200k_base"
+   },
+   {
+    "fixture": "telemetry.csv",
+    "action": "stage4",
+    "tokens_in": 180024,
+    "tokens_out": 294,
+    "bytes_in": 389192,
+    "bytes_out": 783,
+    "counter": "tiktoken/o200k_base"
+   },
+   {
+    "fixture": "openapi.json",
+    "action": "stage4",
+    "tokens_in": 62015,
+    "tokens_out": 996,
+    "bytes_in": 325494,
+    "bytes_out": 2702,
+    "counter": "tiktoken/o200k_base"
+   },
+   {
+    "fixture": "build.log",
+    "action": "stage4",
+    "tokens_in": 14472,
+    "tokens_out": 1347,
+    "bytes_in": 29832,
+    "bytes_out": 4871,
+    "counter": "tiktoken/o200k_base"
+   },
+   {
+    "fixture": "control_README.md",
+    "action": "passthrough",
+    "tokens_in": 2019,
+    "tokens_out": 2019,
+    "bytes_in": 12360,
+    "bytes_out": 12360,
+    "counter": "tiktoken/o200k_base"
+   },
+   {
+    "fixture": "control_lib.rs",
+    "action": "passthrough",
+    "tokens_in": 3524,
+    "tokens_out": 3524,
+    "bytes_in": 11953,
+    "bytes_out": 11953,
+    "counter": "tiktoken/o200k_base"
+   }
+  ]
+ }
+}
