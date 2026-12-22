@@ -1,6 +1,6 @@
 # Token-Budget Autopilot
 
-**GBK Playbook 01 // Kira** · drop-in Grok Bot skill + `tg-budget` wrapper around [token-gatekeeper](https://github.com/BenFrohman/token-gatekeeper).
+**GBS Playbook 01 // Sven** · drop-in Grok Bot skill + `tg-budget` wrapper around [token-gatekeeper](https://github.com/BenFrohman/token-gatekeeper).
 
 Route shell output, web fetches, file reads and logs through token-gatekeeper **before** they enter the model's context. Token sinks (binaries, base64/PEM blobs, minified bundles, lockfiles, DOM dumps, noisy build logs) become short stubs with disk pointers; healthy prose and code pass through byte-for-byte.
 
@@ -93,7 +93,7 @@ Test suite: **28/28 passing** with system Python 3.13 (estimate counter) and wit
 | 03 / Drop-in Grok Bot autopilot rules | [`cards/card_04_autopilot.png`](cards/card_04_autopilot.png) |
 | 04 / Run it in 30 seconds | [`cards/card_05_install.png`](cards/card_05_install.png) |
 
-Re-render: `python3 cards/render_cards.py "28/28 passing"` (needs Pillow; portrait path via `KIRA_PORTRAIT`).
+Re-render: `python3 cards/render_cards.py "28/28 passing"` (needs Pillow; portrait path via `SVEN_PORTRAIT`).
 
 ## Reproduce the build from your terminal
 

@@ -3,7 +3,7 @@ name: token-budget-autopilot
 description: Keep every Grok Bot turn inside its token budget by routing shell output, web fetches, file reads and logs through token-gatekeeper (via scripts/tg-budget) before anything enters context. Healthy prose and code pass through byte-for-byte; token sinks become short stubs with disk pointers you can recover on demand.
 ---
 
-# Token-Budget & Usage Autopilot (GBK Playbook 01 // Kira)
+# Token-Budget & Usage Autopilot (GBS Playbook 01 // Sven)
 
 Use this skill whenever a command, fetch, file read or log could return more than a screenful of output, and always before reading generated artifacts (bundles, lockfiles, source maps, notebooks, CSVs, binaries).
 

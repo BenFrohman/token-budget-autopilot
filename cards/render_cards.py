@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Render the 5-card GBK Playbook 01 // KIRA visual deck (1600x1050 PNG).
+"""Render the 5-card GBS Playbook 01 // SVEN visual deck (1600x1050 PNG).
 
 All numbers are read from data/token-gatekeeper-results.json (verbatim copy of
 token-gatekeeper benchmarks/results.json) and data/local-verification.json.
@@ -10,7 +10,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "cards")
-PORTRAIT = os.environ.get("KIRA_PORTRAIT", os.path.join(ROOT, "cards", "assets", "kira_concept_b_noir.png"))
+PORTRAIT = os.environ.get("SVEN_PORTRAIT", os.path.join(ROOT, "cards", "assets", "sven_avatar.png"))
 W, H = 1600, 1050
 
 BG = (8, 9, 11)
@@ -21,6 +21,8 @@ SLATE2 = (44, 50, 60)
 ACCENT = (226, 232, 240)
 DIM = (118, 126, 138)
 PANEL = (13, 15, 18)
+EMERALD = (16, 185, 129)
+EMERALD_HI = (52, 211, 153)
 
 F = "/usr/share/fonts/truetype/sand-box/google/"
 
@@ -69,14 +71,19 @@ def base(tag_right):
     d = ImageDraw.Draw(im)
     # subtle frame
     d.rectangle([40, 40, W - 41, H - 41], outline=SLATE, width=1)
+    # emerald-chrome corner ticks
+    for (cx, cy, sx, sy) in [(40, 40, 1, 1), (W - 41, 40, -1, 1), (40, H - 41, 1, -1), (W - 41, H - 41, -1, -1)]:
+        d.line([cx, cy, cx + 48 * sx, cy], fill=EMERALD_HI, width=2)
+        d.line([cx, cy, cx, cy + 48 * sy], fill=EMERALD_HI, width=2)
     # header
-    tracked(d, (80, 70), "GBK PLAYBOOK 01 // KIRA", mono(20, 500), CHROME, 3)
+    tracked(d, (80, 70), "GBS PLAYBOOK 01 // SVEN", mono(20, 500), CHROME, 3)
     tracked(d, (0, 70), tag_right, mono(20, 500), DIM, 3, anchor_right=W - 80)
     d.line([80, 112, W - 80, 112], fill=SLATE, width=1)
+    d.line([80, 112, 200, 112], fill=EMERALD, width=1)
     # footer
     d.line([80, H - 104, W - 80, H - 104], fill=SLATE, width=1)
     tracked(d, (80, H - 84), "TOKEN-BUDGET AUTOPILOT", mono(18, 500), DIM, 2.5)
-    tracked(d, (0, H - 84), "GBK // KIRA", mono(18, 500), CHROME, 2.5, anchor_right=W - 80)
+    tracked(d, (0, H - 84), "GBS // SVEN", mono(18, 500), CHROME, 2.5, anchor_right=W - 80)
     return im, d
 
 
